@@ -1,0 +1,60 @@
+---
+---
+
+<!doctype html>
+<html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>OriginCore — Desarrollo web y apps</title>
+	</head>
+	<body>
+		<header>
+			<nav>
+				<a href="/" class="logo">OriginCore</a>
+				<div class="links">
+					<a href="/">Inicio</a>
+					<a href="/proyectos">Proyectos</a>
+					<a href="/contacto">Contacto</a>
+				</div>
+			</nav>
+		</header>
+		<slot />
+	</body>
+</html>
+
+<style is:global>
+	* {
+		box-sizing: border-box;
+	}
+	body {
+		margin: 0;
+		font-family: system-ui, sans-serif;
+		color: #1a1a1a;
+	}
+	header {
+		border-bottom: 1px solid #eee;
+	}
+	nav {
+		max-width: 1000px;
+		margin: 0 auto;
+		padding: 1.25rem 1.5rem;
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+	}
+	nav .logo {
+		font-weight: 700;
+		font-size: 1.25rem;
+		text-decoration: none;
+		color: #1a1a1a;
+	}
+	nav .links a {
+		margin-left: 1.5rem;
+		text-decoration: none;
+		color: #555;
+	}
+	nav .links a:hover {
+		color: #1a1a1a;
+	}
+</style>

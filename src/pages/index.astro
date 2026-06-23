@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+	<section class="hero">
+		<p class="eyebrow">Estudio de desarrollo digital</p>
+		<h1>Construimos sitios web y aplicaciones a la medida.</h1>
+		<p class="subtitle">
+			En OriginCore convertimos ideas en productos digitales rápidos, modernos y hechos para crecer con tu negocio.
+		</p>
+		<a href="/contacto" class="cta">Hablemos de tu proyecto</a>
+	</section>
+</Layout>
+
+<style>
+	.hero {
+		max-width: 1000px;
+		margin: 0 auto;
+		padding: 7rem 1.5rem;
+	}
+	.eyebrow {
+		text-transform: uppercase;
+		letter-spacing: 0.1em;
+		font-size: 0.85rem;
+		font-weight: 600;
+		color: #888;
+		margin: 0 0 1.5rem;
+	}
+	h1 {
+		font-size: 3.5rem;
+		line-height: 1.1;
+		margin: 0 0 1.5rem;
+		max-width: 800px;
+	}
+	.subtitle {
+		font-size: 1.3rem;
+		line-height: 1.6;
+		color: #555;
+		max-width: 620px;
+		margin: 0 0 2.5rem;
+	}
+	.cta {
+		display: inline-block;
+		background: #1a1a1a;
+		color: #fff;
+		text-decoration: none;
+		padding: 0.9rem 1.75rem;
+		border-radius: 8px;
+		font-weight: 600;
+		transition: opacity 0.2s;
+	}
+	.cta:hover {
+		opacity: 0.85;
+	}
+</style>---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+	<section class="hero">
+		<p class="eyebrow">Estudio de desarrollo digital</p>
+		<h1>Construimos sitios web y aplicaciones a la medida.</h1>
+		<p class="subtitle">
+			En OriginCore convertimos ideas en productos digitales rápidos, modernos y hechos para crecer con tu negocio.
+		</p>
+		<a href="/contacto" class="cta">Hablemos de tu proyecto</a>
+	</section>
+</Layout>
+
+<style>
+	.hero {
+		max-width: 1000px;
+		margin: 0 auto;
+		padding: 5rem 1.5rem;
+	}
+	.eyebrow {
+		text-transform: uppercase;
+		letter-spacing: 0.1em;
+		font-size: 0.8rem;
+		font-weight: 600;
+		color: #888;
+		margin: 0 0 1.25rem;
+	}
+	.hero h1 {
+		font-size: clamp(2rem, 6vw, 3.5rem);
+		line-height: 1.1;
+		margin: 0 0 1.5rem;
+		max-width: 800px;
+	}
+	.subtitle {
+		font-size: clamp(1rem, 3vw, 1.3rem);
+		line-height: 1.6;
+		color: #555;
+		max-width: 620px;
+		margin: 0 0 2.5rem;
+	}
+	.hero .cta {
+		display: inline-block;
+		background: #1a1a1a;
+		color: #ffffff;
+		text-decoration: none;
+		padding: 0.9rem 1.75rem;
+		border-radius: 8px;
+		font-weight: 600;
+		transition: opacity 0.2s;
+	}
+	.hero .cta:hover {
+		opacity: 0.85;
+	}
+</style>

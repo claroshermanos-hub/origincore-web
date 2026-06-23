@@ -1,0 +1,131 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const proyectos = [
+	{
+		nombre: 'Aroma Café',
+		tipo: 'Landing de una página',
+		descripcion: 'Página de presentación para una cafetería de barrio: menú, horarios y ubicación.',
+		color: 'linear-gradient(135deg, #d4a373, #8a5a44)',
+		enlace: '/aroma-cafe',
+	},
+	{
+		nombre: 'Estudio Lumen',
+		tipo: 'Sitio multipágina',
+		descripcion: 'Sitio web para un estudio de fotografía, con portafolio, servicios y contacto.',
+		color: 'linear-gradient(135deg, #6d6875, #2b2d42)',
+		enlace: null,
+	},
+	{
+		nombre: 'TareasYa',
+		tipo: 'Aplicación web',
+		descripcion: 'Mini aplicación interactiva para crear y organizar listas de tareas.',
+		color: 'linear-gradient(135deg, #4895ef, #3a0ca3)',
+		enlace: null,
+	},
+];
+---
+
+<Layout>
+	<section class="projects">
+		<h1>Proyectos</h1>
+		<p class="intro">Una muestra de lo que construimos: sitios y aplicaciones diseñados a la medida.</p>
+
+		<div class="grid">
+			{
+				proyectos.map((p) => (
+					<article class="card">
+						<div class="thumb" style={`background: ${p.color}`} />
+						<div class="card-body">
+							<span class="tag">{p.tipo}</span>
+							<h2>{p.nombre}</h2>
+							<p>{p.descripcion}</p>
+							{p.enlace ? (
+								<a href={p.enlace} class="card-link">Ver proyecto →</a>
+							) : (
+								<span class="card-soon">Próximamente</span>
+							)}
+						</div>
+					</article>
+				))
+			}
+		</div>
+	</section>
+</Layout>
+
+<style>
+	.projects {
+		max-width: 1000px;
+		margin: 0 auto;
+		padding: 5rem 1.5rem;
+	}
+	.projects h1 {
+		font-size: clamp(2rem, 6vw, 3rem);
+		margin: 0 0 0.75rem;
+	}
+	.intro {
+		color: #555;
+		font-size: 1.15rem;
+		max-width: 600px;
+		margin: 0 0 3rem;
+	}
+	.grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+		gap: 1.5rem;
+	}
+	.card {
+		border: 1px solid #eee;
+		border-radius: 12px;
+		overflow: hidden;
+		transition: transform 0.2s, box-shadow 0.2s;
+		display: flex;
+		flex-direction: column;
+	}
+	.card:hover {
+		transform: translateY(-4px);
+		box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+	}
+	.thumb {
+		height: 160px;
+	}
+	.card-body {
+		padding: 1.25rem;
+		display: flex;
+		flex-direction: column;
+		flex: 1;
+	}
+	.tag {
+		display: inline-block;
+		font-size: 0.72rem;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		color: #888;
+		margin-bottom: 0.5rem;
+	}
+	.card h2 {
+		font-size: 1.2rem;
+		margin: 0 0 0.5rem;
+	}
+	.card-body p {
+		color: #555;
+		font-size: 0.95rem;
+		line-height: 1.5;
+		margin: 0 0 1.25rem;
+	}
+	.card-link {
+		margin-top: auto;
+		text-decoration: none;
+		font-weight: 600;
+		color: #1a1a1a;
+	}
+	.card-link:hover {
+		color: #b07d4f;
+	}
+	.card-soon {
+		margin-top: auto;
+		font-size: 0.85rem;
+		color: #aaa;
+		font-style: italic;
+	}
+</style>
